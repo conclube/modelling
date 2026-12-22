@@ -1,0 +1,16 @@
+# Runtime caches, test scratch & crash dumps
+memory.dmp
+.aseprite-mcp-appdata/
+.blockbench-mcp-userdata/
+blockbench-mcp/.test-output/
+
+# Node dependencies
+**/node_modules/
+
+# Nested upstream git repositories (checkpointed in their own histories)
+aseprite-src/
+blockbench-src/
+
+# Third-party mod archive & decompiled sources (reconstructed .bbmodels stay tracked)
+assets/FossilsArcheologyRevival/*.jar
+assets/FossilsArcheologyRevival/FossilsArcheologyRevival-decompiled/
