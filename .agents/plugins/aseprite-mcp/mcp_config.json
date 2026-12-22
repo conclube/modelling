@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aseprite": {
+      "command": "node",
+      "args": ["c:/Users/lorentz/Documents/AntiGravity/modelling/aseprite-mcp/server/index.mjs"]
+    }
+  }
+}
