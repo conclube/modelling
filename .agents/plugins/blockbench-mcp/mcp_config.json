@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "blockbench": {
+      "command": "node",
+      "args": ["c:/Users/lorentz/Documents/AntiGravity/modelling/blockbench-mcp/server/index.mjs"]
+    }
+  }
+}
