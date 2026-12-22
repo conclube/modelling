@@ -1,0 +1,11 @@
+{
+  "name": "blockbench-mcp",
+  "version": "1.0.0",
+  "description": "MCP server and F&A reconstruction pipeline for custom Blockbench 5.2.4",
+  "type": "module",
+  "private": true,
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  }
+}
