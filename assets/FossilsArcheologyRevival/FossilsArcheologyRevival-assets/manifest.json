@@ -1,0 +1,3729 @@
+{
+  "generated_at": "2026-12-21T06:17:44.099Z",
+  "format": "bedrock",
+  "blockbench_format_version": "5.0",
+  "total": 69,
+  "passed": 41,
+  "warned": 28,
+  "failed": 0,
+  "by_category": {
+    "fish": 4,
+    "dinosaur": 31,
+    "dinosaur_aquatic": 7,
+    "arthropod": 7,
+    "bird": 6,
+    "dinosaur_fish": 3,
+    "mammal": 6,
+    "monster": 5
+  },
+  "entities": [
+    {
+      "name": "alligator_gar",
+      "category": "fish",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/alligator_gar.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/alligator_gar.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/fish/alligator_gar.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 4,
+      "status": "pass",
+      "bytes": 46841,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 12,
+        "cubes": 12,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 4
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "texturemap.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.9,
+        "anim_motion_delta_pct": 4.6,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\fish_alligator_gar_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\fish_alligator_gar_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "allosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/allosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/allosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/allosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 11,
+      "status": "warn",
+      "bytes": 236229,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 27,
+        "cubes": 23,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "allosaurus_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "warn",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.78,
+        "anim_motion_delta_pct": 3.07,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Cube \"allosaurus\" is degenerate (3 zero axes)"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_allosaurus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "ankylosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/ankylosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/ankylosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/ankylosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 15,
+      "status": "warn",
+      "bytes": 493197,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        256,
+        256
+      ],
+      "counts": {
+        "bones": 32,
+        "cubes": 37,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 15
+      },
+      "markers_added": 4,
+      "default_texture": {
+        "name": "ankylosaurus_male.png",
+        "width": 256,
+        "height": 256
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 7.79,
+        "anim_motion_delta_pct": 5.62,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 19,
+        "ref_diff_count": 0,
+        "warnings": [
+          "19 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_ankylosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_ankylosaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "aquilolamna",
+      "category": "dinosaur_aquatic",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/aquilolamna.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/aquilolamna.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_aquatic/aquilolamna.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 6,
+      "status": "pass",
+      "bytes": 65088,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 15,
+        "cubes": 11,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 6
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "aquilolamna_male.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.1,
+        "anim_motion_delta_pct": 6.25,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_aquilolamna_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "arthropleura",
+      "category": "arthropod",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/arthropleura.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/arthropleura.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/arthropod/arthropleura.bbmodel",
+      "expected_textures": 4,
+      "expected_animations": 5,
+      "status": "pass",
+      "bytes": 95882,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 30,
+        "cubes": 25,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 4,
+        "animations": 5
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "arthropleura_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.77,
+        "anim_motion_delta_pct": 0.7,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_arthropleura_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "brachiosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/brachiosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/brachiosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/brachiosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 11,
+      "status": "warn",
+      "bytes": 646998,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 36,
+        "cubes": 26,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "brachiosaurus_male.png",
+        "width": 256,
+        "height": 256
+      },
+      "verify": {
+        "validator": "warn",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 5.07,
+        "anim_motion_delta_pct": 5.61,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 57,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Rotation keyframe at 1.71 on \"bone\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"bone\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"bone\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"bone\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.67 on \"MidBody\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.04 on \"MidBody\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"MidBody\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"MidBody\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"Neck1\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"Neck1\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"Neck1\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"Neck1\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"Neck1\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.17 on \"Neck2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.63 on \"Neck2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"Neck2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"Neck2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.42 on \"FrontThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.88 on \"FrontThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"FrontThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"FrontThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"FrontThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"FrontThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"FrontThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"FrontThighRightChild\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"FrontThighRightChild\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.67 on \"FrontThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.38 on \"FrontThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"FrontThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"FrontThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"FrontThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"FrontThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"FrontThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.50 on \"FrontThighLeftChild\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"FrontThighLeftChild\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"FrontThighLeftChild\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.33 on \"Tail\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"Tail\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"Tail\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"Tail2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.13 on \"Tail2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.50 on \"Tail2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.75 on \"Tail2\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.67 on \"Tail3\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.88 on \"Tail3\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"Tail3\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"Tail3\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.13 on \"Tail3\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"BackThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"BackThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"BackThighRight\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"rightHindFoot\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"BackThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"BackThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"BackThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"BackThighLeft\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"leftHindFoot\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"leftHindFoot\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"leftHindFoot\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"leftHindFoot\" in \"animation.brachiosaurus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "57 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_brachiosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_brachiosaurus_anim.png",
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_brachiosaurus_uv.png"
+    },
+    {
+      "name": "ceratosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/ceratosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/ceratosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/ceratosaurus.bbmodel",
+      "expected_textures": 13,
+      "expected_animations": 11,
+      "status": "warn",
+      "bytes": 270044,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 28,
+        "cubes": 32,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 13,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "ceratosaurus_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "warn",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 5.22,
+        "anim_motion_delta_pct": 3.1,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 7,
+        "ref_diff_count": 0,
+        "warnings": [
+          "The cube \"bodySpines1\" has 2 faces that are smaller than one unit along an axis, which may render incorrectly in Box UV. Increase the size of the cube to at least 1 or switch to Per-face UV and resize the UV to fix this.",
+          "The cube \"tailSpines2\" has 2 faces that are smaller than one unit along an axis, which may render incorrectly in Box UV. Increase the size of the cube to at least 1 or switch to Per-face UV and resize the UV to fix this.",
+          "The cube \"tailSpines1\" has 2 faces that are smaller than one unit along an axis, which may render incorrectly in Box UV. Increase the size of the cube to at least 1 or switch to Per-face UV and resize the UV to fix this.",
+          "The cube \"bodySpines2\" has 2 faces that are smaller than one unit along an axis, which may render incorrectly in Box UV. Increase the size of the cube to at least 1 or switch to Per-face UV and resize the UV to fix this.",
+          "7 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_ceratosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_ceratosaurus_anim.png",
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_ceratosaurus_uv.png"
+    },
+    {
+      "name": "citipati",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/citipati.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/citipati.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/citipati.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 10,
+      "status": "warn",
+      "bytes": 214565,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 33,
+        "cubes": 26,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 10
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "citipati_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 5.62,
+        "anim_motion_delta_pct": 2.8,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 7,
+        "ref_diff_count": 0,
+        "warnings": [
+          "7 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_citipati_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_citipati_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "coelacanth",
+      "category": "fish",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/coelacanth.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/coelacanth.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/fish/coelacanth.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 4,
+      "status": "pass",
+      "bytes": 46702,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 13,
+        "cubes": 12,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 4
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "texturemap.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 8.1,
+        "anim_motion_delta_pct": 5.16,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\fish_coelacanth_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "compsognathus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/compsognathus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/compsognathus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/compsognathus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 11,
+      "status": "pass",
+      "bytes": 199723,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        32
+      ],
+      "counts": {
+        "bones": 21,
+        "cubes": 17,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "compsognathus_male.png",
+        "width": 64,
+        "height": 32
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.31,
+        "anim_motion_delta_pct": 3.57,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_compsognathus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "confuciusornis",
+      "category": "bird",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/confuciusornis.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/confuciusornis.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/bird/confuciusornis.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 12,
+      "status": "pass",
+      "bytes": 133295,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        32
+      ],
+      "counts": {
+        "bones": 28,
+        "cubes": 26,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 12
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "confuciusornis_male.png",
+        "width": 64,
+        "height": 32
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.74,
+        "anim_motion_delta_pct": 3.5,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_confuciusornis_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "crassigyrinus",
+      "category": "dinosaur_fish",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/crassigyrinus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/crassigyrinus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_fish/crassigyrinus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 9,
+      "status": "pass",
+      "bytes": 81209,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 20,
+        "cubes": 21,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 9
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "crassigyrinus_male.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.07,
+        "anim_motion_delta_pct": 3.02,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_fish_crassigyrinus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "deinonychus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/deinonychus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/deinonychus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/deinonychus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 16,
+      "status": "pass",
+      "bytes": 404517,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 37,
+        "cubes": 31,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 16
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "deinonychus_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.96,
+        "anim_motion_delta_pct": 2.94,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_deinonychus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "dicranurus",
+      "category": "arthropod",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/trilobite.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/trilobite.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/arthropod/dicranurus.bbmodel",
+      "expected_textures": 2,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 21960,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 4,
+        "cubes": 9,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 2,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "dicranurus.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.24,
+        "anim_motion_delta_pct": 6.09,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_dicranurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_dicranurus_anim.png",
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_dicranurus_uv.png"
+    },
+    {
+      "name": "dilophosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/dilophosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/dilophosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/dilophosaurus.bbmodel",
+      "expected_textures": 13,
+      "expected_animations": 19,
+      "status": "pass",
+      "bytes": 409066,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        90
+      ],
+      "counts": {
+        "bones": 40,
+        "cubes": 31,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 13,
+        "animations": 19
+      },
+      "markers_added": 3,
+      "default_texture": {
+        "name": "dilophosaurus_male.png",
+        "width": 128,
+        "height": 90
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.36,
+        "anim_motion_delta_pct": 3.05,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_dilophosaurus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "dimetrodon",
+      "category": "dinosaur",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/dimetrodon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/dimetrodon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/dimetrodon.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 9,
+      "status": "warn",
+      "bytes": 212023,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 24,
+        "cubes": 26,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 9
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "dimetrodon_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 7.51,
+        "anim_motion_delta_pct": 0.64,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Animation \"animation.dimetrodon.attack\" has keyframe at 0.625s beyond length 0.4583s",
+          "Animation \"animation.dimetrodon.speak\" has keyframe at 2.375s beyond length 2.3333s"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_dimetrodon_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_dimetrodon_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "dimorphodon",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/dimorphodon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/dimorphodon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/dimorphodon.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 19,
+      "status": "pass",
+      "bytes": 309988,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 19,
+        "cubes": 19,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 19
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "dimorphodon_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.56,
+        "anim_motion_delta_pct": 2.81,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_dimorphodon_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "diplocaulus",
+      "category": "dinosaur_fish",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/diplocaulus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/diplocaulus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_fish/diplocaulus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 11,
+      "status": "warn",
+      "bytes": 117655,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 36,
+        "cubes": 33,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "diplocaulus_male.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "warn",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.17,
+        "anim_motion_delta_pct": 2.71,
+        "missing_texture_pixels": 0,
+        "oob_faces": 1,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "1 cube face(s) have UV coordinates outside 64x64"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_fish_diplocaulus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_fish_diplocaulus_uv.png"
+    },
+    {
+      "name": "diplodocus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/diplodocus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/diplodocus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/diplodocus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 11,
+      "status": "warn",
+      "bytes": 559914,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        256,
+        128
+      ],
+      "counts": {
+        "bones": 35,
+        "cubes": 37,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "diplodocus_male.png",
+        "width": 256,
+        "height": 128
+      },
+      "verify": {
+        "validator": "warn",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 2.98,
+        "anim_motion_delta_pct": 3.79,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 2,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Rotation keyframe at 1.71 on \"tail2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.13 on \"tail2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.50 on \"tail2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.75 on \"tail2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.67 on \"tail3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.88 on \"tail3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"tail3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"tail3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.13 on \"tail3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"BackThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"BackThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"BackThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"BackThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"leftHindFoot\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"leftHindFoot\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"leftHindFoot\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"leftHindFoot\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.67 on \"upperBody\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.04 on \"upperBody\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"upperBody\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"upperBody\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"neck1\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"neck1\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"neck1\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"neck1\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"neck1\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.17 on \"neck2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.63 on \"neck2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"neck2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"neck2\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.17 on \"neck3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.63 on \"neck3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"neck3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"neck3\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.67 on \"FrontThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.38 on \"FrontThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"FrontThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"FrontThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"FrontThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"FrontThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"FrontThighLeft\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 0.50 on \"FrontThighLeftChild\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 3.42 on \"FrontThighLeftChild\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"FrontThighLeftChild\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.42 on \"FrontThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.88 on \"FrontThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"FrontThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"FrontThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"FrontThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"FrontThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"FrontThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.79 on \"FrontThighRightChild\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 5.50 on \"FrontThighRightChild\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"BackThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"BackThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"BackThighRight\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"rightHindFoot\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 1.71 on \"bone\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.21 on \"bone\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 2.75 on \"bone\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "Rotation keyframe at 4.13 on \"bone\" in \"animation.diplodocus.attack\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline.",
+          "2 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_diplodocus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_diplodocus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "dodo",
+      "category": "bird",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/dodo.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/dodo.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/bird/dodo.bbmodel",
+      "expected_textures": 11,
+      "expected_animations": 14,
+      "status": "warn",
+      "bytes": 120338,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        32
+      ],
+      "counts": {
+        "bones": 17,
+        "cubes": 13,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 11,
+        "animations": 14
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "dodo_male.png",
+        "width": 64,
+        "height": 32
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 11.64,
+        "anim_motion_delta_pct": 7.28,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 8,
+        "ref_diff_count": 0,
+        "warnings": [
+          "8 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_dodo_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_dodo_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "dryosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/dryosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/dryosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/dryosaurus.bbmodel",
+      "expected_textures": 13,
+      "expected_animations": 11,
+      "status": "warn",
+      "bytes": 256545,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 25,
+        "cubes": 20,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 13,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "dryosaurus_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 5.38,
+        "anim_motion_delta_pct": 3.2,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 6,
+        "ref_diff_count": 0,
+        "warnings": [
+          "6 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_dryosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_dryosaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "edaphosaurus",
+      "category": "dinosaur",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/edaphosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/edaphosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/edaphosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 9,
+      "status": "warn",
+      "bytes": 220711,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": false,
+      "uv_size": [
+        256,
+        256
+      ],
+      "counts": {
+        "bones": 34,
+        "cubes": 29,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 9
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "edaphosaurus_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "warn",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 7.66,
+        "anim_motion_delta_pct": 0.17,
+        "missing_texture_pixels": 0,
+        "oob_faces": 4,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "4 cube face(s) have UV coordinates outside 256x256",
+          "Animation \"animation.edaphosaurus.attack\" has keyframe at 0.625s beyond length 0.5833s",
+          "Animation \"animation.edaphosaurus.speak\" has keyframe at 2.375s beyond length 2.3333s"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_edaphosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_edaphosaurus_anim.png",
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_edaphosaurus_uv.png"
+    },
+    {
+      "name": "elasmotherium",
+      "category": "mammal",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/elasmotherium.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/elasmotherium.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/mammal/elasmotherium.bbmodel",
+      "expected_textures": 13,
+      "expected_animations": 8,
+      "status": "warn",
+      "bytes": 286178,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        192,
+        128
+      ],
+      "counts": {
+        "bones": 27,
+        "cubes": 21,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 13,
+        "animations": 8
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "elasmotherium_male.png",
+        "width": 192,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 14.13,
+        "anim_motion_delta_pct": 4.11,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 1,
+        "ref_diff_count": 0,
+        "warnings": [
+          "1 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_elasmotherium_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_elasmotherium_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "gallimimus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/gallimimus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/gallimimus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/gallimimus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 12,
+      "status": "warn",
+      "bytes": 290797,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        256,
+        128
+      ],
+      "counts": {
+        "bones": 38,
+        "cubes": 33,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 12
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "gallimimus_male.png",
+        "width": 256,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 5.19,
+        "anim_motion_delta_pct": 2.42,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 10,
+        "ref_diff_count": 0,
+        "warnings": [
+          "10 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_gallimimus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_gallimimus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "gastornis",
+      "category": "bird",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/gastornis.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/gastornis.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/bird/gastornis.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 13,
+      "status": "pass",
+      "bytes": 289275,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        204,
+        132
+      ],
+      "counts": {
+        "bones": 23,
+        "cubes": 17,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 13
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "gastornis_male.png",
+        "width": 204,
+        "height": 132
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 8.67,
+        "anim_motion_delta_pct": 3.32,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_gastornis_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "henodus",
+      "category": "dinosaur_aquatic",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/henodus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/henodus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_aquatic/henodus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 8,
+      "status": "pass",
+      "bytes": 96278,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 17,
+        "cubes": 14,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 8
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "henodus_male.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 9.8,
+        "anim_motion_delta_pct": 1.62,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_henodus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "ichthyosaurus",
+      "category": "dinosaur_aquatic",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/ichthyosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/ichthyosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_aquatic/ichthyosaurus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 15,
+      "status": "pass",
+      "bytes": 203841,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 21,
+        "cubes": 15,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 15
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "ichthyosaurus_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 6.18,
+        "anim_motion_delta_pct": 6.07,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_ichthyosaurus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "kelenken",
+      "category": "bird",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/kelenken.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/kelenken.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/bird/kelenken.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 13,
+      "status": "warn",
+      "bytes": 297841,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        243,
+        115
+      ],
+      "counts": {
+        "bones": 33,
+        "cubes": 27,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 13
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "kelenken_male.png",
+        "width": 243,
+        "height": 115
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 8.06,
+        "anim_motion_delta_pct": 3.7,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 5,
+        "ref_diff_count": 0,
+        "warnings": [
+          "5 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_kelenken_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_kelenken_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "liopleurodon",
+      "category": "dinosaur_aquatic",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/liopleurodon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/liopleurodon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_aquatic/liopleurodon.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 8,
+      "status": "pass",
+      "bytes": 193576,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        135,
+        75
+      ],
+      "counts": {
+        "bones": 28,
+        "cubes": 20,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 8
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "liopleurodon_male.png",
+        "width": 135,
+        "height": 75
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 6.62,
+        "anim_motion_delta_pct": 1.8,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_liopleurodon_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "lonchodomas",
+      "category": "arthropod",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/trilobite.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/trilobite.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/arthropod/lonchodomas.bbmodel",
+      "expected_textures": 2,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 21739,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 4,
+        "cubes": 9,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 2,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "lonchodomas.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4,
+        "anim_motion_delta_pct": 5.6,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_lonchodomas_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "mammoth",
+      "category": "mammal",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/mammoth.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/mammoth.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/mammal/mammoth.bbmodel",
+      "expected_textures": 13,
+      "expected_animations": 11,
+      "status": "pass",
+      "bytes": 384207,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        180,
+        200
+      ],
+      "counts": {
+        "bones": 37,
+        "cubes": 34,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 13,
+        "animations": 11
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "mammoth_male.png",
+        "width": 180,
+        "height": 200
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 11.31,
+        "anim_motion_delta_pct": 9.01,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_mammoth_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_mammoth_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "megalania",
+      "category": "dinosaur",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/megalania.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/megalania.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/megalania.bbmodel",
+      "expected_textures": 11,
+      "expected_animations": 12,
+      "status": "warn",
+      "bytes": 279975,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        154,
+        64
+      ],
+      "counts": {
+        "bones": 27,
+        "cubes": 24,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 11,
+        "animations": 12
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "megalania_male.png",
+        "width": 154,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 4.18,
+        "anim_motion_delta_pct": 1.01,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 9,
+        "ref_diff_count": 0,
+        "warnings": [
+          "9 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_megalania_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_megalania_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "megaloceros",
+      "category": "mammal",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/megaloceros.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/megaloceros.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/mammal/megaloceros.bbmodel",
+      "expected_textures": 13,
+      "expected_animations": 13,
+      "status": "warn",
+      "bytes": 243531,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        90
+      ],
+      "counts": {
+        "bones": 35,
+        "cubes": 31,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 13,
+        "animations": 13
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "megaloceros_male.png",
+        "width": 128,
+        "height": 90
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 7.65,
+        "anim_motion_delta_pct": 9.21,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 19,
+        "ref_diff_count": 0,
+        "warnings": [
+          "19 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_megaloceros_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_megaloceros_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "megalodon",
+      "category": "dinosaur_aquatic",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/megalodon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/megalodon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_aquatic/megalodon.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 13,
+      "status": "pass",
+      "bytes": 280287,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        256,
+        256
+      ],
+      "counts": {
+        "bones": 27,
+        "cubes": 17,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 13
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "megalodon_male.png",
+        "width": 256,
+        "height": 256
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 7.57,
+        "anim_motion_delta_pct": 2.04,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_megalodon_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "megalograptus",
+      "category": "arthropod",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/megalograptus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/megalograptus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/arthropod/megalograptus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 9,
+      "status": "pass",
+      "bytes": 116272,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        32
+      ],
+      "counts": {
+        "bones": 26,
+        "cubes": 23,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 9
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "megalograptus_male.png",
+        "width": 64,
+        "height": 32
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.66,
+        "anim_motion_delta_pct": 4.41,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_megalograptus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "meganeura",
+      "category": "arthropod",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/meganeura.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/meganeura.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/arthropod/meganeura.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 18,
+      "status": "pass",
+      "bytes": 303822,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 20,
+        "cubes": 17,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 18
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "meganeura_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.08,
+        "anim_motion_delta_pct": 7.14,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_meganeura_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_meganeura_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "mosasaurus",
+      "category": "dinosaur_aquatic",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/mosasaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/mosasaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_aquatic/mosasaurus.bbmodel",
+      "expected_textures": 11,
+      "expected_animations": 9,
+      "status": "pass",
+      "bytes": 253008,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 25,
+        "cubes": 17,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 11,
+        "animations": 9
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "mosasaurus_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.37,
+        "anim_motion_delta_pct": 0.56,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_mosasaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_mosasaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "nautilus",
+      "category": "fish",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/nautilus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/nautilus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/fish/nautilus.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 7,
+      "status": "pass",
+      "bytes": 42795,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        75,
+        47
+      ],
+      "counts": {
+        "bones": 9,
+        "cubes": 8,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 7
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "texturemap.png",
+        "width": 75,
+        "height": 47
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 16.77,
+        "anim_motion_delta_pct": 14.43,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\fish_nautilus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "ornitholestes",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/ornitholestes.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/ornitholestes.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/ornitholestes.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 12,
+      "status": "warn",
+      "bytes": 287073,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        112,
+        64
+      ],
+      "counts": {
+        "bones": 33,
+        "cubes": 30,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 12
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "ornitholestes_male.png",
+        "width": 112,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 4.41,
+        "anim_motion_delta_pct": 2.99,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 3,
+        "ref_diff_count": 0,
+        "warnings": [
+          "3 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_ornitholestes_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_ornitholestes_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "pachycephalosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/pachycephalosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/pachycephalosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/pachycephalosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 14,
+      "status": "warn",
+      "bytes": 309477,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        85
+      ],
+      "counts": {
+        "bones": 26,
+        "cubes": 21,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 14
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "pachycephalosaurus_male.png",
+        "width": 128,
+        "height": 85
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 5.28,
+        "anim_motion_delta_pct": 5.93,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 4,
+        "ref_diff_count": 0,
+        "warnings": [
+          "4 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_pachycephalosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_pachycephalosaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "pachyrhinosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/pachyrhinosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/pachyrhinosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/pachyrhinosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 16,
+      "status": "warn",
+      "bytes": 451846,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        256,
+        128
+      ],
+      "counts": {
+        "bones": 45,
+        "cubes": 40,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 16
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "pachyrhinosaurus_male.png",
+        "width": 256,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 8.79,
+        "anim_motion_delta_pct": 6.44,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 22,
+        "ref_diff_count": 0,
+        "warnings": [
+          "22 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_pachyrhinosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_pachyrhinosaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "parasaurolophus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/parasaurolophus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/parasaurolophus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/parasaurolophus.bbmodel",
+      "expected_textures": 11,
+      "expected_animations": 12,
+      "status": "pass",
+      "bytes": 438044,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        256,
+        128
+      ],
+      "counts": {
+        "bones": 33,
+        "cubes": 25,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 11,
+        "animations": 12
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "parasaurolophus_male.png",
+        "width": 256,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 6.58,
+        "anim_motion_delta_pct": 7.6,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_parasaurolophus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "phorusrhacos",
+      "category": "bird",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/phorusrhacos.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/phorusrhacos.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/bird/phorusrhacos.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 13,
+      "status": "pass",
+      "bytes": 302979,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        243,
+        115
+      ],
+      "counts": {
+        "bones": 33,
+        "cubes": 27,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 13
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "phorusrhacos_male.png",
+        "width": 243,
+        "height": 115
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 8.19,
+        "anim_motion_delta_pct": 4.13,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_phorusrhacos_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "platybelodon",
+      "category": "mammal",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/platybelodon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/platybelodon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/mammal/platybelodon.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 10,
+      "status": "warn",
+      "bytes": 187277,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        162,
+        95
+      ],
+      "counts": {
+        "bones": 32,
+        "cubes": 27,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 10
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "platybelodon_male.png",
+        "width": 162,
+        "height": 95
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 13.52,
+        "anim_motion_delta_pct": 10.04,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Animation \"animation.platybelodon.idle_1_90\" has keyframe at 3.35s beyond length 3.3333s",
+          "Animation \"animation.platybelodon.run\" has keyframe at 1.65s beyond length 1.625s",
+          "Animation \"animation.platybelodon.sleep\" has keyframe at 3.15s beyond length 3.125s",
+          "Animation \"animation.platybelodon.walk\" has keyframe at 3.35s beyond length 3.3333s"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_platybelodon_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_platybelodon_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "plesiosaurus",
+      "category": "dinosaur_aquatic",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/plesiosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/plesiosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_aquatic/plesiosaurus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 7,
+      "status": "warn",
+      "bytes": 120117,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 24,
+        "cubes": 17,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 7
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "plesiosaurus_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 4.17,
+        "anim_motion_delta_pct": 1.4,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 3,
+        "ref_diff_count": 0,
+        "warnings": [
+          "3 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_plesiosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_aquatic_plesiosaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "postosuchus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/postosuchus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/postosuchus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/postosuchus.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 10,
+      "status": "pass",
+      "bytes": 185596,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 22,
+        "cubes": 18,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 10
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "postosuchus_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.59,
+        "anim_motion_delta_pct": 3.83,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_postosuchus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "protoceratops",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/protoceratops.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/protoceratops.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/protoceratops.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 13,
+      "status": "warn",
+      "bytes": 251286,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 30,
+        "cubes": 32,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 13
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "protoceratops_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 8.34,
+        "anim_motion_delta_pct": 4.88,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 44,
+        "ref_diff_count": 0,
+        "warnings": [
+          "44 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_protoceratops_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_protoceratops_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "psittacosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/psittacosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/psittacosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/psittacosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 10,
+      "status": "pass",
+      "bytes": 234117,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 25,
+        "cubes": 27,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 10
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "psittacosaurus_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 6.22,
+        "anim_motion_delta_pct": 3.14,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_psittacosaurus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "pteranodon",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/pteranodon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/pteranodon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/pteranodon.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 16,
+      "status": "pass",
+      "bytes": 299826,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 30,
+        "cubes": 25,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 16
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "pteranodon_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 7.73,
+        "anim_motion_delta_pct": 3.48,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_pteranodon_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_pteranodon_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "quagga",
+      "category": "mammal",
+      "time_period": "cenozoic",
+      "geo_source": "QuaggaModel.java (AbstractHorseModel 64x64 inline reconstruction; jar quagga.geo.json is unused stray raptor mesh)",
+      "anim_source": null,
+      "bbmodel_path": "FossilsArcheologyRevival-assets/mammal/quagga.bbmodel",
+      "expected_textures": 2,
+      "expected_animations": 0,
+      "status": "pass",
+      "bytes": 24501,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 13,
+        "cubes": 15,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 2,
+        "animations": 0
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "quagga_saddled.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 11.01,
+        "anim_motion_delta_pct": null,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": null,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_quagga_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_quagga_uv.png"
+    },
+    {
+      "name": "quetzalcoatlus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/quetzalcoatlus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/quetzalcoatlus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/quetzalcoatlus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 9,
+      "status": "warn",
+      "bytes": 434162,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        165,
+        75
+      ],
+      "counts": {
+        "bones": 33,
+        "cubes": 26,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 9
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "quetzalcoatlus_male.png",
+        "width": 165,
+        "height": 75
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 6.45,
+        "anim_motion_delta_pct": 5.5,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Animation \"eat\" has keyframe at 3.8s beyond length 3.75s"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_quetzalcoatlus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_quetzalcoatlus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "sarcosuchus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/sarcosuchus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/sarcosuchus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/sarcosuchus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 9,
+      "status": "warn",
+      "bytes": 344159,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 27,
+        "cubes": 34,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 9
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "sarcosuchus_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 4.74,
+        "anim_motion_delta_pct": 2.53,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Animation \"animation.sarcosuchus.eat\" has keyframe at 9.8s beyond length 3.3s",
+          "Animation \"animation.sarcosuchus.sleep\" has keyframe at 10.0417s beyond length 10s",
+          "Animation \"animation.sarcosuchus.walk\" has keyframe at 2.9s beyond length 2.8571s"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_sarcosuchus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_sarcosuchus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "scotoharpes",
+      "category": "arthropod",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/trilobite.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/trilobite.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/arthropod/scotoharpes.bbmodel",
+      "expected_textures": 2,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 21711,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 4,
+        "cubes": 9,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 2,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "scotoharpes.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 4.77,
+        "anim_motion_delta_pct": 5.89,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_scotoharpes_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "smilodon",
+      "category": "mammal",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/smilodon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/smilodon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/mammal/smilodon.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 7,
+      "status": "warn",
+      "bytes": 280144,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        115,
+        85
+      ],
+      "counts": {
+        "bones": 39,
+        "cubes": 36,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 7
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "smilodon_male.png",
+        "width": 115,
+        "height": 85
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 12.45,
+        "anim_motion_delta_pct": 4.95,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Animation \"animation.smilodon.sleep\" has keyframe at 5.6s beyond length 5.5556s"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_smilodon_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\mammal_smilodon_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "spinosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/spinosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/spinosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/spinosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 16,
+      "status": "warn",
+      "bytes": 402931,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        149,
+        95
+      ],
+      "counts": {
+        "bones": 46,
+        "cubes": 36,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 16
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "spinosaurus_male.png",
+        "width": 149,
+        "height": 95
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 5.26,
+        "anim_motion_delta_pct": 3.79,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 32,
+        "ref_diff_count": 0,
+        "warnings": [
+          "32 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_spinosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_spinosaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "stegosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/stegosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/stegosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/stegosaurus.bbmodel",
+      "expected_textures": 11,
+      "expected_animations": 21,
+      "status": "pass",
+      "bytes": 729206,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        128
+      ],
+      "counts": {
+        "bones": 51,
+        "cubes": 87,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 11,
+        "animations": 21
+      },
+      "markers_added": 6,
+      "default_texture": {
+        "name": "stegosaurus_male.png",
+        "width": 128,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 8.23,
+        "anim_motion_delta_pct": 7.19,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_stegosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_stegosaurus_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "sturgeon",
+      "category": "fish",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/sturgeon.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/sturgeon.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/fish/sturgeon.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 4,
+      "status": "pass",
+      "bytes": 63443,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 16,
+        "cubes": 16,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 4
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "texturemap.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.36,
+        "anim_motion_delta_pct": 5.1,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\fish_sturgeon_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "therizinosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/therizinosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/therizinosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/therizinosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 20,
+      "status": "pass",
+      "bytes": 599287,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 49,
+        "cubes": 46,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 20
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "therizinosaurus_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 6.99,
+        "anim_motion_delta_pct": 4.99,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_therizinosaurus_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "tiktaalik",
+      "category": "dinosaur_fish",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/tiktaalik.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/tiktaalik.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur_fish/tiktaalik.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 8,
+      "status": "warn",
+      "bytes": 78955,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        32
+      ],
+      "counts": {
+        "bones": 22,
+        "cubes": 19,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 8
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "tiktaalik_male.png",
+        "width": 64,
+        "height": 32
+      },
+      "verify": {
+        "validator": "warn",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.29,
+        "anim_motion_delta_pct": 4.25,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [
+          "Rotation keyframe at 0.83 on \"Rightleg\" in \"animation.tiktaalik.walk\" is not surrounded by smooth keyframes. Multiple smooth keyframes are required to create a smooth spline."
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_fish_tiktaalik_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "titanis",
+      "category": "bird",
+      "time_period": "cenozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/titanis.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/titanis.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/bird/titanis.bbmodel",
+      "expected_textures": 7,
+      "expected_animations": 13,
+      "status": "warn",
+      "bytes": 292119,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        243,
+        115
+      ],
+      "counts": {
+        "bones": 30,
+        "cubes": 24,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 7,
+        "animations": 13
+      },
+      "markers_added": 1,
+      "default_texture": {
+        "name": "titanis_male.png",
+        "width": 243,
+        "height": 115
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "warn",
+        "visual": "pass",
+        "coverage_pct": 7.61,
+        "anim_motion_delta_pct": 3.29,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 5,
+        "ref_diff_count": 0,
+        "warnings": [
+          "5 animation bone track(s) reference missing bones"
+        ],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_titanis_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\bird_titanis_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "triceratops",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/triceratops.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/triceratops.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/triceratops.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 18,
+      "status": "pass",
+      "bytes": 487789,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        97,
+        64
+      ],
+      "counts": {
+        "bones": 37,
+        "cubes": 29,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 18
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "triceratops_male.png",
+        "width": 194,
+        "height": 128
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 8.78,
+        "anim_motion_delta_pct": 6.69,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_triceratops_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_triceratops_anim.png",
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_triceratops_uv.png"
+    },
+    {
+      "name": "tyrannosaurus",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/tyrannosaurus.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/tyrannosaurus.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/tyrannosaurus.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 21,
+      "status": "pass",
+      "bytes": 500125,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 32,
+        "cubes": 22,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 21
+      },
+      "markers_added": 4,
+      "default_texture": {
+        "name": "tyrannosaurus_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.44,
+        "anim_motion_delta_pct": 2.7,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_tyrannosaurus_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_tyrannosaurus_anim.png",
+      "uv_overlay_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_tyrannosaurus_uv.png"
+    },
+    {
+      "name": "velociraptor",
+      "category": "dinosaur",
+      "time_period": "mesozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/velociraptor.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/velociraptor.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/dinosaur/velociraptor.bbmodel",
+      "expected_textures": 9,
+      "expected_animations": 16,
+      "status": "pass",
+      "bytes": 427493,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 40,
+        "cubes": 34,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 9,
+        "animations": 16
+      },
+      "markers_added": 2,
+      "default_texture": {
+        "name": "velociraptor_male.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 5.12,
+        "anim_motion_delta_pct": 3.42,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_velociraptor_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\dinosaur_velociraptor_anim.png",
+      "uv_overlay_png": null
+    },
+    {
+      "name": "walliserops",
+      "category": "arthropod",
+      "time_period": "paleozoic",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/trilobite.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/trilobite.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/arthropod/walliserops.bbmodel",
+      "expected_textures": 2,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 21855,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        64,
+        64
+      ],
+      "counts": {
+        "bones": 4,
+        "cubes": 9,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 2,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "walliserops.png",
+        "width": 64,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 3.39,
+        "anim_motion_delta_pct": 4.46,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\arthropod_walliserops_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "failuresaurus_dodo",
+      "category": "monster",
+      "time_period": "special",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/failuresaurus_dodo.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/failuresaurus_dodo.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/monster/failuresaurus_dodo.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 41469,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 16,
+        "cubes": 15,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "failuresaurus_dodo.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 13.41,
+        "anim_motion_delta_pct": 9.78,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\monster_failuresaurus_dodo_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "failuresaurus_fish",
+      "category": "monster",
+      "time_period": "special",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/failuresaurus_fish.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/failuresaurus_fish.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/monster/failuresaurus_fish.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 52674,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 23,
+        "cubes": 22,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "failuresaurus_fish.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 11.28,
+        "anim_motion_delta_pct": 5.51,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\monster_failuresaurus_fish_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "failuresaurus_flying",
+      "category": "monster",
+      "time_period": "special",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/failuresaurus_flying.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/failuresaurus_flying.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/monster/failuresaurus_flying.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 41869,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 14,
+        "cubes": 13,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "failuresaurus_flying.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 14.6,
+        "anim_motion_delta_pct": 8.19,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\monster_failuresaurus_flying_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "failuresaurus_sauropod",
+      "category": "monster",
+      "time_period": "special",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/failuresaurus_sauropod.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/failuresaurus_sauropod.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/monster/failuresaurus_sauropod.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 33053,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 14,
+        "cubes": 13,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "failuresaurus_sauropod.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 12.81,
+        "anim_motion_delta_pct": 6.02,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\monster_failuresaurus_sauropod_turnaround.png",
+      "anim_strip_png": null,
+      "uv_overlay_png": null
+    },
+    {
+      "name": "failuresaurus_theropod",
+      "category": "monster",
+      "time_period": "special",
+      "geo_source": "FossilsArcheologyRevival-decompiled/assets/fossil/geo/entity/failuresaurus_theropod.geo.json",
+      "anim_source": "FossilsArcheologyRevival-decompiled/assets/fossil/animations/entity/failuresaurus_theropod.animation.json",
+      "bbmodel_path": "FossilsArcheologyRevival-assets/monster/failuresaurus_theropod.bbmodel",
+      "expected_textures": 1,
+      "expected_animations": 3,
+      "status": "pass",
+      "bytes": 38747,
+      "format": "bedrock",
+      "format_version": "5.0",
+      "box_uv": true,
+      "uv_size": [
+        128,
+        64
+      ],
+      "counts": {
+        "bones": 14,
+        "cubes": 13,
+        "meshes": 0,
+        "locators": 0,
+        "textures": 1,
+        "animations": 3
+      },
+      "markers_added": 0,
+      "default_texture": {
+        "name": "failuresaurus_theropod.png",
+        "width": 128,
+        "height": 64
+      },
+      "verify": {
+        "validator": "pass",
+        "geometry": "pass",
+        "textures_uvs": "pass",
+        "animations": "pass",
+        "visual": "pass",
+        "coverage_pct": 13.76,
+        "anim_motion_delta_pct": 7.84,
+        "missing_texture_pixels": 0,
+        "oob_faces": 0,
+        "upstream_orphans": 0,
+        "ref_diff_count": 0,
+        "warnings": [],
+        "errors": []
+      },
+      "turnaround_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\monster_failuresaurus_theropod_turnaround.png",
+      "anim_strip_png": "C:\\Users\\lorentz\\.gemini\\antigravity\\brain\\ef516911-5404-4e0d-8b8a-0fa09efb138b\\scratch\\verification\\monster_failuresaurus_theropod_anim.png",
+      "uv_overlay_png": null
+    }
+  ]
+}
